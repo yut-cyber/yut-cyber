@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yut-cyber/yut-cyber/main/assets/banner.svg" alt="田宇 · 语音算法工程师" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066FF,100:00B4D8&height=240&section=header&text=%E7%94%B0%E5%AE%87&fontSize=64&fontColor=ffffff&fontAlignY=40&desc=%E8%AF%AD%E9%9F%B3%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88%20%C2%B7%20%E8%AE%A9%E6%AF%8F%E4%B8%80%E5%8F%A5%E8%AF%9D%E9%83%BD%E8%A2%AB%E5%90%AC%E6%87%82&descAlignY=60&descSize=20&animation=fadeIn" alt="田宇 · 语音算法工程师" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1000&color=0066FF&center=true&vCenter=true&width=620&lines=%E8%AF%AD%E9%9F%B3%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88;%E8%AE%A9%E6%AF%8F%E4%B8%80%E5%8F%A5%E8%AF%9D%E9%83%BD%E8%A2%AB%E5%90%AC%E6%87%82;%E6%9E%84%E9%9F%B3%E9%9A%9C%E7%A2%8D+ASR+%C2%B7+%E7%AB%AF%E4%BE%A7%E5%94%A4%E9%86%92%E8%AF%8D+%C2%B7+%E9%9F%B3%E4%B9%90%E6%BA%90%E5%88%86%E7%A6%BB;%E6%95%B0%E6%8D%AE%E6%9E%84%E5%BB%BA+%E2%86%92+%E8%AE%AD%E7%BB%83%E8%B0%83%E4%BC%98+%E2%86%92+%E7%AB%AF%E4%BE%A7%E9%83%A8%E7%BD%B2)](https://github.com/DenverCoder1/readme-typing-svg)
 
@@ -69,6 +69,6 @@
 
 [![每日一句](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)](https://github.com/PiyushSuthar/github-readme-quotes)
 
-<img src="https://raw.githubusercontent.com/yut-cyber/yut-cyber/main/assets/footer.svg" alt="数据构建 → 训练调优 → 端侧部署 · 全流程独立落地" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,100:0066FF&height=120&section=footer&text=%E6%95%B0%E6%8D%AE%E6%9E%84%E5%BB%BA%20%E2%86%92%20%E8%AE%AD%E7%BB%83%E8%B0%83%E4%BC%98%20%E2%86%92%20%E7%AB%AF%E4%BE%A7%E9%83%A8%E7%BD%B2&fontSize=20&fontColor=ffffff&fontAlignY=72" alt="数据构建 → 训练调优 → 端侧部署" width="100%" />
 
 </div>
