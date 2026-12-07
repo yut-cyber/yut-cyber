@@ -49,6 +49,11 @@
 
 ![连续贡献](https://streak-stats.demolab.com?user=yut-cyber&theme=default&hide_border=true&background=FFFFFF00&ring=0066FF&fire=0066FF&currStreakLabel=0066FF)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yut-cyber/yut-cyber/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="贡献贪吃蛇" src="https://raw.githubusercontent.com/yut-cyber/yut-cyber/output/github-contribution-grid-snake.svg" />
+</picture>
+
 </div>
 
 ---
