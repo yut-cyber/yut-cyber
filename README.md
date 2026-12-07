@@ -36,28 +36,23 @@
 
 ## 精选项目
 
-<div align="center">
-
-<a href="https://github.com/yut-cyber/morning-report"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yut-cyber&repo=morning-report&title_color=0066FF&icon_color=0066FF&text_color=0A2540&hide_border=true" alt="AI 每日早报" /></a>
-<a href="https://github.com/yut-cyber/tokenbom-prices"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yut-cyber&repo=tokenbom-prices&title_color=0066FF&icon_color=0066FF&text_color=0A2540&hide_border=true" alt="TokenBom 模型价格榜" /></a>
-
-<a href="https://github.com/yut-cyber/three-kingdoms-atlas"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yut-cyber&repo=three-kingdoms-atlas&title_color=0066FF&icon_color=0066FF&text_color=0A2540&hide_border=true" alt="三国历史地图" /></a>
-<a href="https://github.com/yut-cyber/travel-plan"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yut-cyber&repo=travel-plan&title_color=0066FF&icon_color=0066FF&text_color=0A2540&hide_border=true" alt="travel-plan" /></a>
-
-</div>
+| 项目 | 简介 | 状态 |
+|---|---|---|
+| [**AI 每日早报**](https://github.com/yut-cyber/morning-report) | 每日自动生成的 AI 早报站：GitHub 热门、HuggingFace 论文、ASR 前沿、HN 快讯 | ![stars](https://img.shields.io/github/stars/yut-cyber/morning-report?style=flat-square&color=0066FF&label=stars) ![更新](https://img.shields.io/github/last-commit/yut-cyber/morning-report?style=flat-square&color=00B4D8&label=%E6%9B%B4%E6%96%B0) |
+| [**TokenBom 模型价格榜**](https://github.com/yut-cyber/tokenbom-prices) | 单文件零依赖的大模型价格对比与月成本估算工具 | ![stars](https://img.shields.io/github/stars/yut-cyber/tokenbom-prices?style=flat-square&color=0066FF&label=stars) ![更新](https://img.shields.io/github/last-commit/yut-cyber/tokenbom-prices?style=flat-square&color=00B4D8&label=%E6%9B%B4%E6%96%B0) |
+| [**三国历史地图**](https://github.com/yut-cyber/three-kingdoms-atlas) | 交互式三国历史地图事件图（公元 184–280） | ![stars](https://img.shields.io/github/stars/yut-cyber/three-kingdoms-atlas?style=flat-square&color=0066FF&label=stars) ![更新](https://img.shields.io/github/last-commit/yut-cyber/three-kingdoms-atlas?style=flat-square&color=00B4D8&label=%E6%9B%B4%E6%96%B0) |
+| [**travel-plan**](https://github.com/yut-cyber/travel-plan) | 个人网页实验场 | ![stars](https://img.shields.io/github/stars/yut-cyber/travel-plan?style=flat-square&color=0066FF&label=stars) ![更新](https://img.shields.io/github/last-commit/yut-cyber/travel-plan?style=flat-square&color=00B4D8&label=%E6%9B%B4%E6%96%B0) |
 
 ## GitHub 数据
 
 <div align="center">
 
-![田宇的 GitHub 数据](https://github-readme-stats.vercel.app/api?username=yut-cyber&show_icons=true&theme=default&title_color=0066FF&icon_color=0066FF&text_color=0A2540&hide_border=true)
-![常用语言](https://github-readme-stats.vercel.app/api/top-langs/?username=yut-cyber&layout=compact&theme=default&title_color=0066FF&text_color=0A2540&hide_border=true)
+![个人概览](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yut-cyber&theme=default)
+
+![GitHub 数据](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yut-cyber&theme=default)
+![仓库语言分布](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yut-cyber&theme=default)
 
 ![连续贡献](https://streak-stats.demolab.com?user=yut-cyber&theme=default&hide_border=true&background=FFFFFF00&ring=0066FF&fire=0066FF&currStreakLabel=0066FF)
-
-![最近31天贡献曲线](https://github-readme-activity-graph.vercel.app/graph?username=yut-cyber&bg_color=ffffff&color=0066ff&line=00b4d8&point=0a2540&area=true&hide_border=true&custom_title=%E6%9C%80%E8%BF%9131%E5%A4%A9%E8%B4%A1%E7%8C%AE%E6%9B%B2%E7%BA%BF)
-
-![成就奖杯](https://github-profile-trophy.vercel.app/?username=yut-cyber&theme=flat&no-frame=true&column=6&margin-w=15)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yut-cyber/yut-cyber/output/github-contribution-grid-snake-dark.svg" />
