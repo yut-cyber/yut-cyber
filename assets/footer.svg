@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">
+  <defs>
+    <linearGradient id="bgf" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00B4D8"/>
+      <stop offset="55%" stop-color="#0090FF"/>
+      <stop offset="100%" stop-color="#0066FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,34 C200,6 360,56 600,34 C840,12 1000,56 1200,30 L1200,110 L0,110 Z" fill="url(#bgf)" opacity="0.35"/>
+  <path d="M0,48 C220,20 420,62 640,46 C860,30 1020,60 1200,44 L1200,110 L0,110 Z" fill="url(#bgf)"/>
+  <text x="600" y="86" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="16" fill="#FFFFFF" letter-spacing="2">数据构建 → 训练调优 → 端侧部署 · 全流程独立落地</text>
+</svg>
