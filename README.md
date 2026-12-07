@@ -17,10 +17,10 @@
 ## 📰 今日早报头条
 
 <!-- MORNING:START -->
-> 📰 **AI 每日早报 · 2026-12-06** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
-> 1. [Infisical/infisical](https://github.com/Infisical/infisical) — Infisical 是用于保护秘密、证书、访问和 AI 代理的开源平台。（TypeScript · ★ 32,183 · 今日 +499）
-> 2. [jundot/omlx](https://github.com/jundot/omlx) — 适用于 Apple Silicon 的大型语言模型推理服务器，具有连续批处理和 SSD 缓存 — 从 m…（Python · ★ 24,574 · 今日 +81）
-> 3. [unslothai/unsloth](https://github.com/unslothai/unsloth) — 用于运行和训练大型语言模型和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-…（Python · ★ 81,370 · 今日 +181）
+> 📰 **AI 每日早报 · 2026-12-07** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
+> 1. [Niko1221/Strata](https://github.com/Niko1221/Strata) — 任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 St…（C++ · ★ 55,205 · 今日 +1,170）
+> 2. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) — 比特币核心集成/暂存树（C++ · ★ 91,932 · 今日 +276）
+> 3. [andrewyng/openworker](https://github.com/andrewyng/openworker) — 暂无描述, 点击查看仓库详情（Python · ★ 21,720 · 今日 +427）
 <!-- MORNING:END -->
 
 <sub>每天 18:30 自动同步自 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
