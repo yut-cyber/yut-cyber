@@ -8,7 +8,7 @@
 
 [![Morning Report](https://img.shields.io/badge/AI_每日早报-每日更新-0066FF?style=for-the-badge)](https://yut-cyber.github.io/morning-report/)
 [![Email](https://img.shields.io/badge/邮箱-2079912730%40qq.com-0A2540?style=for-the-badge)](mailto:2079912730@qq.com)
-![访客计数](https://komarev.com/ghpvc/?username=yut-cyber&label=%E8%AE%BF%E5%AE%A2%E8%AE%A1%E6%95%B0&color=0066FF&labelColor=0A2540&style=for-the-badge)
+![访客计数](https://komarev.com/ghpvc/?username=yut-cyber&label=VISITORS&color=0066FF&labelColor=0A2540&style=for-the-badge)
 
 </div>
 
@@ -22,11 +22,12 @@
 
 <div align="center">
 
-[![技能图标](https://skillicons.dev/icons?i=python,pytorch,tensorflow,onnx,git,linux,vscode&theme=light)](https://skillicons.dev)
+[![技能图标](https://skillicons.dev/icons?i=python,pytorch,tensorflow,git,linux,vscode&theme=light)](https://skillicons.dev)
 
 [![NeMo](https://img.shields.io/badge/NeMo-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://github.com/NVIDIA/NeMo)
 [![FunASR](https://img.shields.io/badge/FunASR-0066FF?style=flat-square)](https://github.com/modelscope/FunASR)
 [![DeepSpeed](https://img.shields.io/badge/DeepSpeed-0A2540?style=flat-square)](https://github.com/microsoft/DeepSpeed)
+[![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)](https://github.com/microsoft/onnxruntime)
 ![模型压缩](https://img.shields.io/badge/模型压缩-INT8_量化_·_剪枝_·_蒸馏_·_LoRA-00B4D8?style=flat-square)
 ![评测体系](https://img.shields.io/badge/评测体系-CER_·_WER_·_RTF-0066FF?style=flat-square)
 
@@ -44,8 +45,6 @@
 ## GitHub 数据
 
 <div align="center">
-
-[![个人概览](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yut-cyber&theme=default)](https://github.com/yut-cyber)
 
 [![连续贡献](https://streak-stats.demolab.com?user=yut-cyber&theme=default&hide_border=true&background=FFFFFF00&ring=0066FF&fire=0066FF&currStreakLabel=0066FF)](https://github.com/yut-cyber)
 
