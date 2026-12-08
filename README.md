@@ -17,10 +17,10 @@
 ## 📰 今日早报头条
 
 <!-- MORNING:START -->
-> 📰 **AI 每日早报 · 2026-12-07** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
-> 1. [Niko1221/Strata](https://github.com/Niko1221/Strata) — 任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 St…（C++ · ★ 55,205 · 今日 +1,170）
-> 2. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) — 比特币核心集成/暂存树（C++ · ★ 91,932 · 今日 +276）
-> 3. [andrewyng/openworker](https://github.com/andrewyng/openworker) — 暂无描述, 点击查看仓库详情（Python · ★ 21,720 · 今日 +427）
+> 📰 **AI 每日早报 · 2026-12-08** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
+> 1. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — 用于编码代理的 Chrome DevTools（TypeScript · ★ 61,985 · 今日 +400）
+> 2. [helm/helm](https://github.com/helm/helm) — Kubernetes 包管理器（Go · ★ 30,648 · 今日 +17）
+> 3. [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — 代理技能：将任何流程、想法或问题设计到 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重组为一…（Python · ★ 9,568 · 今日 +1,704）
 <!-- MORNING:END -->
 
 <sub>每天 18:30 自动同步自 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
