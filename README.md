@@ -17,10 +17,10 @@
 ## 📰 今日早报头条
 
 <!-- MORNING:START -->
-> 📰 **AI 每日早报 · 2026-12-08** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
-> 1. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — 用于编码代理的 Chrome DevTools（TypeScript · ★ 61,985 · 今日 +400）
-> 2. [helm/helm](https://github.com/helm/helm) — Kubernetes 包管理器（Go · ★ 30,648 · 今日 +17）
-> 3. [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — 代理技能：将任何流程、想法或问题设计到 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重组为一…（Python · ★ 9,568 · 今日 +1,704）
+> 📰 **AI 每日早报 · 2026-12-09** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
+> 1. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — 用于编码代理的 Chrome DevTools（TypeScript · ★ 62,628 · 今日 +577）
+> 2. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) — 开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运…（Rust · ★ 14,071 · 今日 +1,585）
+> 3. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 红队自主黑客代理（Python · ★ 9,528 · 今日 +602）
 <!-- MORNING:END -->
 
 <sub>每天 18:30 自动同步自 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
