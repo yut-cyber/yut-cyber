@@ -17,10 +17,10 @@
 ## 📰 今日早报头条
 
 <!-- MORNING:START -->
-> 📰 **AI 每日早报 · 2026-12-09** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
-> 1. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — 用于编码代理的 Chrome DevTools（TypeScript · ★ 62,628 · 今日 +577）
-> 2. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) — 开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运…（Rust · ★ 14,071 · 今日 +1,585）
-> 3. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 红队自主黑客代理（Python · ★ 9,528 · 今日 +602）
+> 📰 **AI 每日早报 · 2026-12-11** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
+> 1. [langbot-app/LangBot](https://github.com/langbot-app/LangBot) — Production-grade platform for building agentic IM bo…（Python · ★ 21,399 · 今日 +845）
+> 2. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) — 开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运…（Rust · ★ 15,958 · 今日 +1,750）
+> 3. [mksglu/context-mode](https://github.com/mksglu/context-mode) — 免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文…（JavaScript · ★ 35,738 · 今日 +438）
 <!-- MORNING:END -->
 
 <sub>每天 18:30 自动同步自 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
