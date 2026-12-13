@@ -17,10 +17,10 @@
 ## 📰 今日早报头条
 
 <!-- MORNING:START -->
-> 📰 **AI 每日早报 · 2026-12-12** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
-> 1. [mksglu/context-mode](https://github.com/mksglu/context-mode) — 免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文…（JavaScript · ★ 36,379 · 今日 +469）
-> 2. [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — 用于多阶段安全审计的编码代理技能，具有独立验证、机器可读的结果（JavaScript · ★ 84,767 · 今日 +453）
-> 3. [langbot-app/LangBot](https://github.com/langbot-app/LangBot) — AI agents that work in your chats - 让 AI 在对话里干活 / Wo…（Python · ★ 22,813 · 今日 +1,555）
+> 📰 **AI 每日早报 · 2026-12-13** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
+> 1. [mksglu/context-mode](https://github.com/mksglu/context-mode) — 免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文…（JavaScript · ★ 37,584 · 今日 +1,273）
+> 2. [zed-industries/gpui](https://github.com/zed-industries/gpui) — 一个 GPU 加速的 Rust 开源 UI 框架，结合了立即模式和保留模式。 🚀（Rust · ★ 5,800 · 今日 +648）
+> 3. [langbot-app/LangBot](https://github.com/langbot-app/LangBot) — AI agents that work in your chats - 让 AI 在对话里干活 / Wo…（Python · ★ 23,701 · 今日 +926）
 <!-- MORNING:END -->
 
 <sub>每天 18:30 自动同步自 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
