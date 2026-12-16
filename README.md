@@ -17,10 +17,10 @@
 ## 📰 今日早报头条
 
 <!-- MORNING:START -->
-> 📰 **AI 每日早报 · 2026-12-15** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
-> 1. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — 开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Stu…（TypeScript · ★ 103,464 · 今日 +2,731）
-> 2. [mksglu/context-mode](https://github.com/mksglu/context-mode) — 免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文…（JavaScript · ★ 40,076 · 今日 +1,524）
-> 3. [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) — 单个二进制文件中的开源、自托管客户支持台。 Intercom、Zendesk、Chatwoot 的轻量级…（Go · ★ 4,761 · 今日 +773）
+> 📰 **AI 每日早报 · 2026-12-16** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
+> 1. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 红队自主黑客代理（Python · ★ 15,663 · 今日 +1,689）
+> 2. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — 开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Stu…（TypeScript · ★ 106,464 · 今日 +3,188）
+> 3. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 与您共同成长的代理商（Python · ★ 272,918 · 今日 +671）
 <!-- MORNING:END -->
 
 <sub>每天 18:30 自动同步自 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
