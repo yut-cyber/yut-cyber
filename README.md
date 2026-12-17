@@ -17,10 +17,10 @@
 ## 📰 今日早报头条
 
 <!-- MORNING:START -->
-> 📰 **AI 每日早报 · 2026-12-16** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
-> 1. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 红队自主黑客代理（Python · ★ 15,663 · 今日 +1,689）
-> 2. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — 开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Stu…（TypeScript · ★ 106,464 · 今日 +3,188）
-> 3. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 与您共同成长的代理商（Python · ★ 272,918 · 今日 +671）
+> 📰 **AI 每日早报 · 2026-12-17** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
+> 1. [openai/plugins](https://github.com/openai/plugins) — OpenAI 插件（JavaScript · ★ 10,472 · 今日 +620）
+> 2. [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) — 快速、原生的 Microsoft Teams 聊天客户端。（Rust · ★ 2,761 · 今日 +825）
+> 3. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — 开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Stu…（TypeScript · ★ 109,093 · 今日 +2,118）
 <!-- MORNING:END -->
 
 <sub>每天 18:30 自动同步自 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
