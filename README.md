@@ -17,10 +17,10 @@
 ## 📰 今日早报头条
 
 <!-- MORNING:START -->
-> 📰 **AI 每日早报 · 2026-12-18** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
-> 1. [openai/plugins](https://github.com/openai/plugins) — OpenAI 插件（JavaScript · ★ 11,565 · 今日 +1,248）
-> 2. [mattpocock/skills](https://github.com/mattpocock/skills) — 真正工程师的技能。直接来自我的 .agents 目录。（Shell · ★ 351,179 · 今日 +1,347）
-> 3. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) — 从氛围编码到代理工程 - 实践使克劳德变得完美（HTML · ★ 72,821 · 今日 +1,265）
+> 📰 **AI 每日早报 · 2026-12-19** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
+> 1. [mattpocock/skills](https://github.com/mattpocock/skills) — 真正工程师的技能。直接来自我的 .agents 目录。（Shell · ★ 352,277 · 今日 +1,243）
+> 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 在您的编码代理的指导下，通过代码进行电影放映和动作设计。（TypeScript · ★ 4,297 · 今日 +677）
+> 3. [openai/plugins](https://github.com/openai/plugins) — OpenAI 插件（JavaScript · ★ 12,094 · 今日 +1,136）
 <!-- MORNING:END -->
 
 <sub>每天 18:30 自动同步自 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
