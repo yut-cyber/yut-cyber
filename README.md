@@ -17,10 +17,10 @@
 ## 📰 今日早报头条
 
 <!-- MORNING:START -->
-> 📰 **AI 每日早报 · 2026-12-19** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
-> 1. [mattpocock/skills](https://github.com/mattpocock/skills) — 真正工程师的技能。直接来自我的 .agents 目录。（Shell · ★ 352,277 · 今日 +1,243）
-> 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 在您的编码代理的指导下，通过代码进行电影放映和动作设计。（TypeScript · ★ 4,297 · 今日 +677）
-> 3. [openai/plugins](https://github.com/openai/plugins) — OpenAI 插件（JavaScript · ★ 12,094 · 今日 +1,136）
+> 📰 **AI 每日早报 · 2026-12-20** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
+> 1. [google/GNM](https://github.com/google/GNM) — 从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。（Python · ★ 3,241 · 今日 +351）
+> 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 在您的编码代理的指导下，通过代码进行电影放映和动作设计。（TypeScript · ★ 5,627 · 今日 +1,319）
+> 3. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) — 超过 3,823 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Curso…（Python · ★ 52,292 · 今日 +91）
 <!-- MORNING:END -->
 
 <sub>每天 18:30 自动同步自 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
