@@ -60,12 +60,10 @@
 
 ## 精选项目
 
-| 项目 | 简介 | 状态 |
-|---|---|---|
-| [**AI 每日早报**](https://github.com/yut-cyber/morning-report) | 每日自动生成的 AI 早报站：GitHub 热门、HuggingFace 论文、ASR 前沿、HN 快讯 | [![stars](https://img.shields.io/github/stars/yut-cyber/morning-report?style=flat-square&color=0066FF&label=stars)](https://github.com/yut-cyber/morning-report) [![更新](https://img.shields.io/github/last-commit/yut-cyber/morning-report?style=flat-square&color=00B4D8&label=%E6%9B%B4%E6%96%B0)](https://github.com/yut-cyber/morning-report) |
-| [**TokenBom 模型价格榜**](https://github.com/yut-cyber/tokenbom-prices) | 单文件零依赖的大模型价格对比与月成本估算工具 | [![stars](https://img.shields.io/github/stars/yut-cyber/tokenbom-prices?style=flat-square&color=0066FF&label=stars)](https://github.com/yut-cyber/tokenbom-prices) [![更新](https://img.shields.io/github/last-commit/yut-cyber/tokenbom-prices?style=flat-square&color=00B4D8&label=%E6%9B%B4%E6%96%B0)](https://github.com/yut-cyber/tokenbom-prices) |
-| [**三国历史地图**](https://github.com/yut-cyber/three-kingdoms-atlas) | 交互式三国历史地图事件图（公元 184–280） | [![stars](https://img.shields.io/github/stars/yut-cyber/three-kingdoms-atlas?style=flat-square&color=0066FF&label=stars)](https://github.com/yut-cyber/three-kingdoms-atlas) [![更新](https://img.shields.io/github/last-commit/yut-cyber/three-kingdoms-atlas?style=flat-square&color=00B4D8&label=%E6%9B%B4%E6%96%B0)](https://github.com/yut-cyber/three-kingdoms-atlas) |
-| [**travel-plan**](https://github.com/yut-cyber/travel-plan) | 个人网页实验场 | [![stars](https://img.shields.io/github/stars/yut-cyber/travel-plan?style=flat-square&color=0066FF&label=stars)](https://github.com/yut-cyber/travel-plan) [![更新](https://img.shields.io/github/last-commit/yut-cyber/travel-plan?style=flat-square&color=00B4D8&label=%E6%9B%B4%E6%96%B0)](https://github.com/yut-cyber/travel-plan) |
+| | |
+|---|---|
+| [![AI 每日早报](assets/card-morning-report.svg)](https://github.com/yut-cyber/morning-report) | [![TokenBom 模型价格榜](assets/card-tokenbom.svg)](https://github.com/yut-cyber/tokenbom-prices) |
+ |[![三国历史地图](assets/card-atlas.svg)](https://github.com/yut-cyber/three-kingdoms-atlas) | [![travel-plan](assets/card-travel.svg)](https://github.com/yut-cyber/travel-plan) |
 
 <details>
 <summary>🔍 展开：研究项目细节</summary>
@@ -76,6 +74,11 @@
 - **多语种 ASR 评测与压缩**：9 语言评测体系，模型压缩 ~4× 且错误率 9.8% → 7.1%
 
 </details>
+
+## 成就徽章
+<div align="center">
+<img src="assets/achievements.svg" alt="GitHub 成就徽章：Pull Shark / YOLO / Quickdraw / Pair Extraordinaire" width="100%" />
+</div>
 
 ## GitHub 数据
 
