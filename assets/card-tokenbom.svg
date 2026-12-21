@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 170" width="560" height="170" role="img" aria-label="💰 TokenBom 模型价格榜">
+<style>.t{font:700 25px 'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;fill:#0A2540}.d{font:400 19px 'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;fill:#4A6B8A}.m{font:600 16px ui-monospace,Menlo,Consolas,monospace;fill:#7FA8C9}</style>
+<rect x="2" y="2" width="556" height="166" rx="16" fill="#FFFFFF" stroke="#D7E8F5" stroke-width="2"/>
+<rect x="2" y="2" width="10" height="166" rx="5" fill="#00B4D8"/>
+<text class="t" x="34" y="52">💰 TokenBom 模型价格榜</text>
+<text class="d" x="34" y="92">大模型价格对比与月成本估算</text>
+<text class="d" x="34" y="120">单文件 · 零依赖 · 纯前端</text>
+<circle cx="42" cy="146" r="6" fill="#00B4D8"/><text class="m" x="56" y="152">HTML</text>
+<text class="m" x="526" y="152" text-anchor="end">★ 2 · 更新 08-30</text>
+</svg>
