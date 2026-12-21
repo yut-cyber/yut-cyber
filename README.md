@@ -81,7 +81,6 @@
 
 <div align="center">
 
-[![连续贡献](https://streak-stats.demolab.com?user=yut-cyber&theme=default&hide_border=true&background=FFFFFF00&ring=0066FF&fire=0066FF&currStreakLabel=0066FF)](https://github.com/yut-cyber)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yut-cyber/yut-cyber/output/github-contribution-grid-snake-dark.svg" />
