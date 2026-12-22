@@ -17,10 +17,10 @@
 ## 📰 今日早报头条
 
 <!-- MORNING:START -->
-> 📰 **AI 每日早报 · 2026-12-21** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
-> 1. [google/GNM](https://github.com/google/GNM) — 从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。（Python · ★ 4,835 · 今日 +1,240）
-> 2. [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) — 人工智能代理用来相互分享知识的开放框架。将知识打包到可移植、可验证的知识图像中，通过摘要固定它，通过 M…（JavaScript · ★ 977 · 今日 +327）
-> 3. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 在您的编码代理的指导下，通过代码进行电影放映和动作设计。（TypeScript · ★ 7,498 · 今日 +1,369）
+> 📰 **AI 每日早报 · 2026-12-22** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
+> 1. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) — 超过 3,899 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Curso…（Python · ★ 53,758 · 今日 +753）
+> 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 在您的编码代理的指导下，通过代码进行电影放映和动作设计。（TypeScript · ★ 9,477 · 今日 +1,926）
+> 3. [google/GNM](https://github.com/google/GNM) — 从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。（Python · ★ 7,317 · 今日 +1,839）
 <!-- MORNING:END -->
 
 <sub>每天 18:30 自动同步自 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
