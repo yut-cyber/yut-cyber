@@ -17,10 +17,10 @@
 ## 📰 今日早报头条
 
 <!-- MORNING:START -->
-> 📰 **AI 每日早报 · 2026-12-23** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
-> 1. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) — NVIDIA Open Computer Agent (NOCA): a computer-use ag…（Python · ★ 9,594 · 今日 +2,518）
-> 2. [google/GNM](https://github.com/google/GNM) — An open ecosystem of parametric human models and per…（Python · ★ 8,523 · 今日 +2,312）
-> 3. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) — A high-performance distributed file system designed…（C++ · ★ 12,301 · 今日 +568）
+> 📰 **AI 每日早报 · 2026-12-24** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
+> 1. [mlflow/mlflow](https://github.com/mlflow/mlflow) — 适用于代理、大型语言模型和 ML 模型的开源 AI 工程平台。 MLflow 使各种规模的团队能够调试、…（Python · ★ 29,832 · 今日 +14）
+> 2. [pydantic/pydantic](https://github.com/pydantic/pydantic) — 使用 Python 类型提示进行数据验证（Python · ★ 30,316 · 今日 +34）
+> 3. [apache/kafka](https://github.com/apache/kafka) — Apache Kafka - 分布式事件流平台（Java · ★ 34,507 · 今日 +17）
 <!-- MORNING:END -->
 
 <sub>每天 18:30 自动同步自 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
