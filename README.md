@@ -17,10 +17,10 @@
 ## 📰 今日早报头条
 
 <!-- MORNING:START -->
-> 📰 **AI 每日早报 · 2026-12-24** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
-> 1. [mlflow/mlflow](https://github.com/mlflow/mlflow) — 适用于代理、大型语言模型和 ML 模型的开源 AI 工程平台。 MLflow 使各种规模的团队能够调试、…（Python · ★ 29,832 · 今日 +14）
-> 2. [pydantic/pydantic](https://github.com/pydantic/pydantic) — 使用 Python 类型提示进行数据验证（Python · ★ 30,316 · 今日 +34）
-> 3. [apache/kafka](https://github.com/apache/kafka) — Apache Kafka - 分布式事件流平台（Java · ★ 34,507 · 今日 +17）
+> 📰 **AI 每日早报 · 2026-12-25** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
+> 1. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — 一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。（Python · ★ 170,657 · 今日 +1,251）
+> 2. [google-gemini/demolab](https://github.com/google-gemini/demolab) — 用于构建和重现 Gemini 模型演示的技能、提示和脚本（JavaScript · ★ 9,649 · 今日 +560）
+> 3. [google/skills](https://github.com/google/skills) — Google 产品和技术的代理技能（Python · ★ 27,571 · 今日 +267）
 <!-- MORNING:END -->
 
 <sub>每天 18:30 自动同步自 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
