@@ -17,10 +17,10 @@
 ## 📰 今日早报头条
 
 <!-- MORNING:START -->
-> 📰 **AI 每日早报 · 2026-12-26** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
-> 1. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — dsh-go — DeepSeek Harness Claude Code Codex Antigrav…（Dart · ★ 78,443 · 今日 +2,375）
-> 2. [google-gemini/demolab](https://github.com/google-gemini/demolab) — 用于构建和重现 Gemini 模型演示的技能、提示和脚本（JavaScript · ★ 10,349 · 今日 +870）
-> 3. [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — 安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+大型语言模型Agent，…（Go · ★ 61,379 · 今日 +469）
+> 📰 **AI 每日早报 · 2026-12-27** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
+> 1. [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — 📡 Your own AI-powered news radar. Generates daily br…（Python · ★ 20,005 · 今日 +1,276）
+> 2. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。（Python · ★ 8,260 · 今日 +512）
+> 3. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — 一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。（Python · ★ 173,328 · 今日 +1,299）
 <!-- MORNING:END -->
 
 <sub>每天 18:30 自动同步自 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
