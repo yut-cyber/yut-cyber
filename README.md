@@ -4,13 +4,11 @@
 
 <img src="assets/cat-coding.gif" width="420" alt="猫猫打字中" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1000&color=0066FF&center=true&vCenter=true&width=620&lines=%E5%86%85%E8%92%99%E5%8F%A4%E5%A4%A7%E5%AD%A6+%C2%B7+%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%8A%80%E6%9C%AF%E7%A1%95%E5%A3%AB%E5%9C%A8%E8%AF%BB;%E8%AF%AD%E9%9F%B3%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88;%E8%AE%A9%E6%AF%8F%E4%B8%80%E5%8F%A5%E8%AF%9D%E9%83%BD%E8%A2%AB%E5%90%AC%E6%87%82;%E6%9E%84%E9%9F%B3%E9%9A%9C%E7%A2%8D+ASR+%C2%B7+%E7%AB%AF%E4%BE%A7%E5%94%A4%E9%86%92%E8%AF%8D+%C2%B7+%E9%9F%B3%E4%B9%90%E6%BA%90%E5%88%86%E7%A6%BB;%E6%95%B0%E6%8D%AE%E6%9E%84%E5%BB%BA+%E2%86%92+%E8%AE%AD%E7%BB%83%E8%B0%83%E4%BC%98+%E2%86%92+%E7%AB%AF%E4%BE%A7%E9%83%A8%E7%BD%B2)](https://github.com/DenverCoder1/readme-typing-svg)
 
 <img src="assets/imu-logo.png" height="46" alt="内蒙古大学校徽" style="vertical-align: middle" />&nbsp;&nbsp;<b>内蒙古大学</b> · 计算机技术硕士在读（2024–2027）
 
 [![Morning Report](https://img.shields.io/badge/AI_每日早报-每日更新-0066FF?style=for-the-badge)](https://yut-cyber.github.io/morning-report/)
 [![Email](https://img.shields.io/badge/邮箱-2079912730%40qq.com-0A2540?style=for-the-badge)](mailto:2079912730@qq.com)
-![访客计数](https://komarev.com/ghpvc/?username=yut-cyber&label=VISITORS&color=0066FF&labelColor=0A2540&style=for-the-badge)
 
 </div>
 
@@ -19,33 +17,6 @@
 | 🔭 正在做什么 | 💼 实习经历 |
 |---|---|
 | **构音障碍 ASR 个性化微调**：少量个人样本适配，让目标用户的话被准确识别<br>**研究方向**：带分频 RNN 音乐源分离（MUSDB18-HQ）<br>**教育**：内蒙古大学计算机技术硕士（2024–2027，专业第一入学）· 软件工程本科（GPA 3.45/4） | **北京芯智睿声**（2026.09 至今）：构音障碍 ASR 个性化微调、TTS 数据合成与标注规范、模型评估<br>**PLAUD AI**：端侧唤醒词、多语种 ASR 评测与模型压缩<br>**滴滴出行**：ASR 轻量化、翻译模型蒸馏与部署 |
-
-## 技术栈
-
-<div align="center">
-
-[![技能图标](https://skillicons.dev/icons?i=python,pytorch,tensorflow,git,linux,vscode&theme=light)](https://skillicons.dev)
-
-[![NeMo](https://img.shields.io/badge/NeMo-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://github.com/NVIDIA/NeMo)
-[![FunASR](https://img.shields.io/badge/FunASR-0066FF?style=flat-square)](https://github.com/modelscope/FunASR)
-[![DeepSpeed](https://img.shields.io/badge/DeepSpeed-0A2540?style=flat-square)](https://github.com/microsoft/DeepSpeed)
-[![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)](https://github.com/microsoft/onnxruntime)
-![模型压缩](https://img.shields.io/badge/模型压缩-INT8_量化_·_剪枝_·_蒸馏_·_LoRA-00B4D8?style=flat-square)
-![评测体系](https://img.shields.io/badge/评测体系-CER_·_WER_·_RTF-0066FF?style=flat-square)
-
-</div>
-
-<details>
-<summary>🔍 展开：完整工具链与模型经验</summary>
-
-- **语音框架**：自研 WeNet 架构框架，适配 Whisper / Paraformer / FireRed / GLM-ASR / Qwen3-ASR 等模型
-- **训练与微调**：全参数微调、LoRA / MoLoRA、个性化微调、TTS 数据合成（CosyVoice 3）与标注规范建设
-- **模型优化**：INT8 量化、剪枝、知识蒸馏、推理加速
-- **端侧部署**：TFLite / ONNX Runtime，唤醒词与 ASR 端侧落地
-- **评测体系**：CER / WER / RTF，多语种 ASR 评测（9 语言）与日语 ITN
-- **数据工程**：语音数据流水线、TTS 文本清洗与去重防泄漏
-
-</details>
 
 ## 精选项目
 
@@ -75,6 +46,33 @@
 <!-- MORNING:END -->
 
 <sub>完整版见 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
+
+</details>
+
+## 技术栈
+
+<div align="center">
+
+[![技能图标](https://skillicons.dev/icons?i=python,pytorch,tensorflow,git,linux,vscode&theme=light)](https://skillicons.dev)
+
+[![NeMo](https://img.shields.io/badge/NeMo-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://github.com/NVIDIA/NeMo)
+[![FunASR](https://img.shields.io/badge/FunASR-0066FF?style=flat-square)](https://github.com/modelscope/FunASR)
+[![DeepSpeed](https://img.shields.io/badge/DeepSpeed-0A2540?style=flat-square)](https://github.com/microsoft/DeepSpeed)
+[![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)](https://github.com/microsoft/onnxruntime)
+![模型压缩](https://img.shields.io/badge/模型压缩-INT8_量化_·_剪枝_·_蒸馏_·_LoRA-00B4D8?style=flat-square)
+![评测体系](https://img.shields.io/badge/评测体系-CER_·_WER_·_RTF-0066FF?style=flat-square)
+
+</div>
+
+<details>
+<summary>🔍 展开：完整工具链与模型经验</summary>
+
+- **语音框架**：自研 WeNet 架构框架，适配 Whisper / Paraformer / FireRed / GLM-ASR / Qwen3-ASR 等模型
+- **训练与微调**：全参数微调、LoRA / MoLoRA、个性化微调、TTS 数据合成（CosyVoice 3）与标注规范建设
+- **模型优化**：INT8 量化、剪枝、知识蒸馏、推理加速
+- **端侧部署**：TFLite / ONNX Runtime，唤醒词与 ASR 端侧落地
+- **评测体系**：CER / WER / RTF，多语种 ASR 评测（9 语言）与日语 ITN
+- **数据工程**：语音数据流水线、TTS 文本清洗与去重防泄漏
 
 </details>
 
