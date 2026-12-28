@@ -22,7 +22,7 @@
 
 | | |
 |---|---|
-| [![dsh-zh-interaction](assets/card-dsh.svg)](https://github.com/yut-cyber/dsh-zh-interaction) | [![AI 每日早报](assets/card-morning-report.svg)](https://github.com/yut-cyber/morning-report) |
+| [![dsh-interaction-language](assets/card-dsh.svg)](https://github.com/yut-cyber/dsh-interaction-language) | [![AI 每日早报](assets/card-morning-report.svg)](https://github.com/yut-cyber/morning-report) |
 | [![个人主页](assets/card-homepage.svg)](https://yut-cyber.github.io/) | |
 
 <details>
