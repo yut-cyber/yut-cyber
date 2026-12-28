@@ -52,7 +52,7 @@
 | | |
 |---|---|
 | [![dsh-zh-interaction](assets/card-dsh.svg)](https://github.com/yut-cyber/dsh-zh-interaction) | [![AI 每日早报](assets/card-morning-report.svg)](https://github.com/yut-cyber/morning-report) |
- |[![三国历史地图](assets/card-atlas.svg)](https://github.com/yut-cyber/three-kingdoms-atlas) | [![个人主页](assets/card-homepage.svg)](https://yut-cyber.github.io/) |
+| [![个人主页](assets/card-homepage.svg)](https://yut-cyber.github.io/) | |
 
 <details>
 <summary>🔍 展开：研究项目细节</summary>

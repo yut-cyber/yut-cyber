@@ -4,7 +4,6 @@ import html, json, os, urllib.request
 PROJECTS = [
     ("card-dsh", "dsh-zh-interaction", "🐋 dsh-zh-interaction", "让 DSH Agent 用简体中文交互", "工具描述 · 进度汇报 · 最终回复", "#0066FF"),
     ("card-morning-report", "morning-report", "📰 AI 每日早报", "每日自动生成的 AI 早报站", "GitHub 热门 · HF 论文 · ASR 前沿", "#0066FF"),
-    ("card-atlas", "three-kingdoms-atlas", "🗺️ 三国历史地图", "交互式三国历史地图事件图", "公元 184–280 · 数据可视化", "#00B4D8"),
     ("card-homepage", "yut-cyber.github.io", "🏠 个人主页", "在读，在路上", "生活向个人主页", "#00B4D8"),
 ]
 def fetch(repo):
