@@ -14,22 +14,11 @@
 
 </div>
 
-## 📰 今日早报头条
-
-<!-- MORNING:START -->
-> 📰 **AI 每日早报 · 2026-12-27** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
-> 1. [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — 📡 Your own AI-powered news radar. Generates daily br…（Python · ★ 20,005 · 今日 +1,276）
-> 2. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。（Python · ★ 8,260 · 今日 +512）
-> 3. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — 一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。（Python · ★ 173,328 · 今日 +1,299）
-<!-- MORNING:END -->
-
-<sub>每天 18:30 自动同步自 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
-
 ## 关于我
 
-| 🔭 正在做什么 | 📈 代表成果 |
+| 🔭 正在做什么 | 💼 实习经历 |
 |---|---|
-| **构音障碍 ASR 个性化微调**：少量个人样本适配，让目标用户的话被准确识别<br>**研究方向**：带分频 RNN 音乐源分离（MUSDB18-HQ）<br>**实习经历**：北京芯智睿声（构音障碍 ASR）· PLAUD AI（端侧唤醒词、多语种 ASR 评测与压缩）· 滴滴出行（ASR 轻量化、翻译蒸馏部署）<br>**教育**：内蒙古大学计算机技术硕士（2024–2027，专业第一入学）· 软件工程本科（GPA 3.45/4） | 唤醒率 **73.5% → 94.1%**<br>端侧误报 **222 → 1 次**<br>ASR 推理耗时 **−32%**<br>翻译处理能力 **~20×**<br>模型压缩 **~4×**（错误率 9.8% → 7.1%）<br>构音障碍个性化微调错误率 **30 → 7 / 90 → 13** |
+| **构音障碍 ASR 个性化微调**：少量个人样本适配，让目标用户的话被准确识别<br>**研究方向**：带分频 RNN 音乐源分离（MUSDB18-HQ）<br>**教育**：内蒙古大学计算机技术硕士（2024–2027，专业第一入学）· 软件工程本科（GPA 3.45/4） | **北京芯智睿声**（2026.09 至今）：构音障碍 ASR 个性化微调、TTS 数据合成与标注规范、模型评估<br>**PLAUD AI**：端侧唤醒词、多语种 ASR 评测与模型压缩<br>**滴滴出行**：ASR 轻量化、翻译模型蒸馏与部署 |
 
 ## 技术栈
 
@@ -51,10 +40,10 @@
 
 - **语音框架**：自研 WeNet 架构框架，适配 Whisper / Paraformer / FireRed / GLM-ASR / Qwen3-ASR 等模型
 - **训练与微调**：全参数微调、LoRA / MoLoRA、个性化微调、TTS 数据合成（CosyVoice 3）与标注规范建设
-- **模型优化**：INT8 量化、剪枝、知识蒸馏、推理加速（ASR 推理耗时 −32%、翻译吞吐 ~20×）
+- **模型优化**：INT8 量化、剪枝、知识蒸馏、推理加速
 - **端侧部署**：TFLite / ONNX Runtime，唤醒词与 ASR 端侧落地
 - **评测体系**：CER / WER / RTF，多语种 ASR 评测（9 语言）与日语 ITN
-- **数据工程**：百万小时级数据流水线、TTS 文本清洗与去重防泄漏
+- **数据工程**：语音数据流水线、TTS 文本清洗与去重防泄漏
 
 </details>
 
@@ -62,16 +51,30 @@
 
 | | |
 |---|---|
-| [![AI 每日早报](assets/card-morning-report.svg)](https://github.com/yut-cyber/morning-report) | [![TokenBom 模型价格榜](assets/card-tokenbom.svg)](https://github.com/yut-cyber/tokenbom-prices) |
- |[![三国历史地图](assets/card-atlas.svg)](https://github.com/yut-cyber/three-kingdoms-atlas) | [![travel-plan](assets/card-travel.svg)](https://github.com/yut-cyber/travel-plan) |
+| [![dsh-zh-interaction](assets/card-dsh.svg)](https://github.com/yut-cyber/dsh-zh-interaction) | [![AI 每日早报](assets/card-morning-report.svg)](https://github.com/yut-cyber/morning-report) |
+ |[![三国历史地图](assets/card-atlas.svg)](https://github.com/yut-cyber/three-kingdoms-atlas) | [![个人主页](assets/card-homepage.svg)](https://yut-cyber.github.io/) |
 
 <details>
 <summary>🔍 展开：研究项目细节</summary>
 
-- **构音障碍 ASR 个性化微调**（研究进行中）：面向目标用户的少量样本适配，轻度错误率 30 → 7、重度 90 → 13
+- **构音障碍 ASR 个性化微调**（研究进行中）：面向目标用户的少量样本适配与个性化微调
 - **带分频 RNN 音乐源分离**：半监督学习，MUSDB18-HQ 数据集，uSDR / cSDR 评测
-- **端侧唤醒词**："Hey Plaud / OK Plaud"，唤醒率 73.5% → 94.1%，误报 222 → 1 次
-- **多语种 ASR 评测与压缩**：9 语言评测体系，模型压缩 ~4× 且错误率 9.8% → 7.1%
+- **端侧唤醒词**："Hey Plaud / OK Plaud"，端侧唤醒词训练、误报控制与部署
+- **多语种 ASR 评测与压缩**：多语种评测体系建设与模型压缩部署
+
+</details>
+
+<details>
+<summary>📰 今日早报头条（每天 18:30 自动同步）</summary>
+
+<!-- MORNING:START -->
+> 📰 **AI 每日早报 · 2026-12-27** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
+> 1. [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — 📡 Your own AI-powered news radar. Generates daily br…（Python · ★ 20,005 · 今日 +1,276）
+> 2. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。（Python · ★ 8,260 · 今日 +512）
+> 3. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — 一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。（Python · ★ 173,328 · 今日 +1,299）
+<!-- MORNING:END -->
+
+<sub>完整版见 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
 
 </details>
 

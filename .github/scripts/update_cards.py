@@ -2,10 +2,10 @@
 """Regenerate project card SVGs from GitHub API. Run by Actions daily."""
 import html, json, os, urllib.request
 PROJECTS = [
+    ("card-dsh", "dsh-zh-interaction", "🐋 dsh-zh-interaction", "让 DSH Agent 用简体中文交互", "工具描述 · 进度汇报 · 最终回复", "#0066FF"),
     ("card-morning-report", "morning-report", "📰 AI 每日早报", "每日自动生成的 AI 早报站", "GitHub 热门 · HF 论文 · ASR 前沿", "#0066FF"),
-    ("card-tokenbom", "tokenbom-prices", "💰 TokenBom 模型价格榜", "大模型价格对比与月成本估算", "单文件 · 零依赖 · 纯前端", "#00B4D8"),
     ("card-atlas", "three-kingdoms-atlas", "🗺️ 三国历史地图", "交互式三国历史地图事件图", "公元 184–280 · 数据可视化", "#00B4D8"),
-    ("card-travel", "travel-plan", "🧪 travel-plan", "个人网页实验场", "personal web playground", "#0066FF"),
+    ("card-homepage", "yut-cyber.github.io", "🏠 个人主页", "在读，在路上", "生活向个人主页", "#00B4D8"),
 ]
 def fetch(repo):
     req = urllib.request.Request(f"https://api.github.com/repos/yut-cyber/{repo}",
