@@ -39,10 +39,10 @@
 <summary>📰 今日早报头条（每天 18:30 自动同步）</summary>
 
 <!-- MORNING:START -->
-> 📰 **AI 每日早报 · 2026-12-31** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
-> 1. [cursor/plugins](https://github.com/cursor/plugins) — 光标插件规范和官方插件（TypeScript · ★ 33,382 · 今日 +2,574）
-> 2. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。（Python · ★ 15,241 · 今日 +2,326）
-> 3. [mattpocock/skills](https://github.com/mattpocock/skills) — 真正工程师的技能。直接来自我的 .agents 目录。（Shell · ★ 362,847 · 今日 +1,689）
+> 📰 **AI 每日早报 · 2027-01-01** — GitHub 热门 Top 3（[完整版 →](https://yut-cyber.github.io/morning-report/)）
+> 1. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。（Python · ★ 16,253 · 今日 +1,260）
+> 2. [mattpocock/skills](https://github.com/mattpocock/skills) — 真正工程师的技能。直接来自我的 .agents 目录。（Shell · ★ 363,905 · 今日 +1,489）
+> 3. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) — Shannon 是一位针对 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别…（TypeScript · ★ 56,137 · 今日 +207）
 <!-- MORNING:END -->
 
 <sub>完整版见 [AI 每日早报](https://yut-cyber.github.io/morning-report/)</sub>
